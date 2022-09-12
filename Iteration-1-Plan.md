@@ -3,6 +3,7 @@
 A functional web application that shows poll questions and gives users the option to select one from a list of options. The number of "votes" for each option in the chosen poll question is accurately displayed by the application. Results hold up even after an application restart.
 
 ## Features
+
 1. Show a page with a list of the most recent poll questions.
 2. A publishing date (or "beginning date") is assigned to each poll question, and the question is not displayed before that date.
 3. Each poll question includes a link that takes the user to a page with the question and a list of options. A visitor can make a choice and then cast their vote by pressing a button. His choice is noted.
@@ -11,6 +12,7 @@ A functional web application that shows poll questions and gives users the optio
 6. Using the admin interface, poll questions are made (no custom interface yet).
 
 ## Acceptance Criteria
+
 1. During voting time, the web application can show a list of open polls.
 2. Voters may cast votes.
 3. The navigation links are functional.

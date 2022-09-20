@@ -1,3 +1,8 @@
 ## Goal
 
-Add authentication and logging system.
+Add authentication and 1 vote per question features.
+
+## Features
+
+1. Only allow voting for authenticated users.
+2. Users can replace their vote choice to a new one within the polls period.
